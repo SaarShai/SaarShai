@@ -1,0 +1,17 @@
+# Saar Shai
+
+Independent researcher in number theory, Farey fractions and formally checked computation.
+I develop this work with AI models and disclose their role in every paper.
+ORCID: [0009-0002-2266-7909](https://orcid.org/0009-0002-2266-7909)
+
+## Papers
+
+| Paper | Status | Code and data |
+|---|---|---|
+| Exceptional primes and factorizations of leading power sums over F_q[t] | Submitted to arXiv, December 2026 | [exceptional-primes-power-sums](https://github.com/SaarShai/exceptional-primes-power-sums) |
+| Sharp density thresholds for consecutive triples in stable sets | Preprint | [stable-sets-consecutive-triples](https://github.com/SaarShai/stable-sets-consecutive-triples) |
+| The first four consecutive integers n with 2φ(n) ≤ n | Submitted to arXiv, December 2026 | [totient-runs](https://github.com/SaarShai/totient-runs/releases/tag/v1.1.1) |
+
+Two AI systems reviewed each paper. No human expert has reviewed them yet, so corrections are welcome as issues on each repository.
+
+More research, Lean work and earlier projects: [mathematics](https://github.com/SaarShai/mathematics).

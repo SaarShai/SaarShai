@@ -16,4 +16,6 @@ ORCID: [0009-0002-2266-7909](https://orcid.org/0009-0002-2266-7909)
 
 Two AI systems reviewed each paper. No human expert has reviewed them yet, so corrections are welcome as issues on each repository.
 
+[BibTeX for all five preprints](https://github.com/SaarShai/mathematics/blob/main/papers.bib)
+
 More research, Lean work and earlier projects: [mathematics](https://github.com/SaarShai/mathematics).

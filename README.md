@@ -10,9 +10,9 @@ ORCID: [0009-0002-2266-7909](https://orcid.org/0009-0002-2266-7909)
 |---|---|---|
 | [Counting linear sets of high minimum weight on a projective line](https://github.com/SaarShai/linear-set-counts/blob/main/companion.pdf) | Working preprint | [linear-set-counts](https://github.com/SaarShai/linear-set-counts) |
 | [Completing finite point sets without adding directions](https://github.com/SaarShai/affine-completion/blob/main/paper/completion.pdf) | Working preprint | [affine-completion](https://github.com/SaarShai/affine-completion) |
-| Exceptional primes and factorizations of leading power sums over F_q[t] | Submitted to arXiv, December 2026 | [exceptional-primes-power-sums](https://github.com/SaarShai/exceptional-primes-power-sums) |
+| Exceptional primes and factorizations of leading power sums over F_q[t] | Working preprint | [exceptional-primes-power-sums](https://github.com/SaarShai/exceptional-primes-power-sums) |
 | Sharp density thresholds for consecutive triples in stable sets | Preprint | [stable-sets-consecutive-triples](https://github.com/SaarShai/stable-sets-consecutive-triples) |
-| The first four consecutive integers n with 2φ(n) ≤ n | Submitted to arXiv, December 2026 | [totient-runs](https://github.com/SaarShai/totient-runs/releases/tag/v1.1.1) |
+| The first four consecutive integers n with 2φ(n) ≤ n | Working preprint | [totient-runs](https://github.com/SaarShai/totient-runs/releases/tag/v1.1.1) |
 
 Two AI systems reviewed each paper. No human expert has reviewed them yet, so corrections are welcome as issues on each repository.
 

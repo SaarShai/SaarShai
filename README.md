@@ -8,6 +8,7 @@ ORCID: [0009-0002-2266-7909](https://orcid.org/0009-0002-2266-7909)
 
 | Paper | Status | Code and data |
 |---|---|---|
+| [Permutation factorizations robust to omitted transpositions](https://github.com/SaarShai/robust-swaps/blob/main/Robust-swaps.pdf) | Working preprint | [robust-swaps](https://github.com/SaarShai/robust-swaps) |
 | [Counting linear sets of high minimum weight on a projective line](https://github.com/SaarShai/linear-set-counts/blob/main/companion.pdf) | Working preprint | [linear-set-counts](https://github.com/SaarShai/linear-set-counts) |
 | [Completing finite point sets without adding directions](https://github.com/SaarShai/affine-completion/blob/main/paper/completion.pdf) | Working preprint | [affine-completion](https://github.com/SaarShai/affine-completion) |
 | Exceptional primes and factorizations of leading power sums over F_q[t] | Working preprint | [exceptional-primes-power-sums](https://github.com/SaarShai/exceptional-primes-power-sums) |
@@ -16,6 +17,6 @@ ORCID: [0009-0002-2266-7909](https://orcid.org/0009-0002-2266-7909)
 
 Two AI systems reviewed each paper. No human expert has reviewed them yet, so corrections are welcome as issues on each repository.
 
-[BibTeX for all five preprints](https://github.com/SaarShai/mathematics/blob/main/papers.bib)
+[BibTeX for all six preprints](https://github.com/SaarShai/mathematics/blob/main/papers.bib)
 
 More research, Lean work and earlier projects: [mathematics](https://github.com/SaarShai/mathematics).
